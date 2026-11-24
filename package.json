@@ -1,0 +1,27 @@
+{
+  "dependencies": {
+    "express": "^5.3.0",
+    "nodemon": "^3.1.14",
+    "sqlite": "^5.1.1"
+  },
+  "scripts": {
+    "dev": "nodemon app.js"
+  },
+  "name": "2026wsd-decklist",
+  "version": "1.0.0",
+  "description": "View the Readme",
+  "main": "app.js",
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/B3C4U5E/2026WSD-Decklist.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/B3C4U5E/2026WSD-Decklist/issues"
+  },
+  "homepage": "https://github.com/B3C4U5E/2026WSD-Decklist#readme"
+}

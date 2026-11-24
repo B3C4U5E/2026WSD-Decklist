@@ -1,0 +1,31 @@
+body {
+  margin: 0px;
+}
+
+.navbar {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 5px 5%;
+  background-color: darkblue;
+}
+
+.nav-links {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  list-style: none;
+  align-items: center;
+  padding: 0px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+}
+
+header {
+  font-size: xx-large;
+}
