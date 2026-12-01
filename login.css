@@ -1,0 +1,13 @@
+.response {
+  color: red;
+}
+
+.login {
+  max-width: 800px;
+  padding: 20px;
+}
+
+body {
+  background-color: darkblue;
+  justify-content: center;
+}

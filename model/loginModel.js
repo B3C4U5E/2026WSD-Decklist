@@ -7,13 +7,13 @@ function postUser(username, password) {
   return db.prepare(`
     INSERT OR IGNORE INTO accounts (username, password)
     VALUES (?, ?)
-  `).run(username, password);
+  `).run(username, password) > 0;
 }
-function putUser(username, password) {
+// function putUser(username, password) {
 
-}
-function deleteUser(username, password) {
+// }
+// function deleteUser(username, password) {
 
-}
+// }
 
-module.exports = { getUser, postUser, putUser, deleteUser };
+module.exports = { getUser, postUser/*, putUser, deleteUser*/ };

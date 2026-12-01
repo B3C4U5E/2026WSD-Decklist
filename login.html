@@ -6,16 +6,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login</title>
     <link rel="stylesheet" href="login.css">
+    <script src="login.js" defer></script>
   </head>
 
   <body>
-    <form action="api/login" method="get">
-      <input type="text" placeholder="Enter username" id="username" required>
-      <br><br>
-      <input type="password" placeholder="Enter password" id="password" required>
-      <br><br>
-      <button type="submit">Submit</button>
-    </form>
+    <section class="login">
+      <form action="api/login" method="get">
+        <input type="text" placeholder="Enter username" id="username" required>
+        <br><br>
+        <input type="password" placeholder="Enter password" id="password" required>
+        <br><br>
+        <button type="submit">Submit</button>
+      </form>
+    </section>
   </body>
 
 </html>
