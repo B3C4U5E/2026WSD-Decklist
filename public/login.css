@@ -5,9 +5,11 @@
 .login {
   max-width: 800px;
   padding: 20px;
+  background-color: white;
 }
 
 body {
   background-color: darkblue;
   justify-content: center;
+  flex-direction: column;
 }

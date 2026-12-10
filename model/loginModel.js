@@ -1,7 +1,7 @@
 const db = require("../config/dbConnect");
 
 function getUser(username, password) {
-  return db.prepare(`SELECT * FROM accounts WHERE username = ? AND passwprd = ?`).get(username, password);
+  return db.prepare(`SELECT * FROM accounts WHERE username = ? AND password = ?`).get(username, password);
 }
 function postUser(username, password) {
   return db.prepare(`
